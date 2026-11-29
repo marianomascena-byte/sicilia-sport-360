@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-11-29T15:29:11.136222+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-11-29T16:23:00.612272+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 0,
   "status": "active",
   "articles": [
+    {
+      "id": "0124011c06b44d",
+      "title": "Coda inventa un eurogol, il Catania evita la sconfitta a Casarano",
+      "label": "Coda inventa un eurogol, il Catania evita la sconfitta a Casarano",
+      "url": "https://livesicilia.it/casarano-catania-1-1-eurogol-coda/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-11-29T15:55:15+00:00",
+      "sport": "Calcio",
+      "province": "Catania"
+    },
     {
       "id": "dc90cc8b68b5a0",
       "title": "Catania Fc, in viaggio verso Casarano: i convocati di Longo",
