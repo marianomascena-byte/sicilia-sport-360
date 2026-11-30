@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-11-30T04:13:21.100096+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-11-30T05:37:52.232315+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 0,
   "status": "active",
   "articles": [
+    {
+      "id": "03e979ab46686b",
+      "title": "Palermo, dare a Pippo quel che è di Pippo",
+      "label": "Palermo, dare a Pippo quel che è di Pippo",
+      "url": "https://livesicilia.it/palermo-inzaghi-macchina-risultati-critiche/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-11-30T05:25:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "0124011c06b44d",
       "title": "Coda inventa un eurogol, il Catania evita la sconfitta a Casarano",
