@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-02T04:48:33.622465+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-02T06:56:08.055001+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
-  "status": "stale",
+  "searches_ok": 1,
+  "status": "active",
   "articles": [
+    {
+      "id": "a4af697c98d8ed",
+      "title": "Il Palermo verso Verona: gli infortuni e il calendario",
+      "label": "Il Palermo verso Verona: gli infortuni e il calendario",
+      "url": "https://livesicilia.it/serie-b-verona-palermo-orario-giorno-calendario/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-02T05:50:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "03e979ab46686b",
       "title": "Palermo, dare a Pippo quel che è di Pippo",
