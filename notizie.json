@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T21:45:47.359832+00:00",
+  "generated_at": "2026-12-04T10:49:44.170139+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 2,
   "status": "stale",
   "articles": [
     {
@@ -12,16 +12,6 @@
       "url": "https://livesicilia.it/serie-b-verona-palermo-orario-giorno-calendario/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-02T05:50:00+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "03e979ab46686b",
-      "title": "Palermo, dare a Pippo quel che è di Pippo",
-      "label": "Palermo, dare a Pippo quel che è di Pippo",
-      "url": "https://livesicilia.it/palermo-inzaghi-macchina-risultati-critiche/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-11-30T05:25:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
