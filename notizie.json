@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-05T10:31:28.835796+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-12-05T18:54:20.857756+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 2,
-  "status": "stale",
+  "searches_ok": 0,
+  "status": "active",
   "articles": [
+    {
+      "id": "1aeb6d46006e2a",
+      "title": "Palermo a Verona, Inzaghi: “Siamo consapevoli della nostra forza”",
+      "label": "Palermo a Verona, Inzaghi: “Siamo consapevoli della nostra forza”",
+      "url": "https://livesicilia.it/palermo-a-verona-inzaghi-conferenza-stampa/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-05T14:18:58+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "a4af697c98d8ed",
       "title": "Il Palermo verso Verona: gli infortuni e il calendario",
