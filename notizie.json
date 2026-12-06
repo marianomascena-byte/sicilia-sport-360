@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-06T00:53:38.536942+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-06T08:44:14.238986+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
+  "searches_ok": 2,
   "status": "active",
   "articles": [
+    {
+      "id": "c09ddfc44cf497",
+      "title": "Palermo a Verona, al Bentegodi una sfida tra… “nobili”",
+      "label": "Palermo a Verona, al Bentegodi una sfida tra… “nobili”",
+      "url": "https://livesicilia.it/palermo-a-verona-al-bentegodi-una-sfida-tra-nobili/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-06T06:00:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "547a94896e507d",
       "title": "Catania-Cavese, Longo: “Vogliamo dare una svolta alla stagione”",
@@ -22,16 +32,6 @@
       "url": "https://livesicilia.it/palermo-a-verona-inzaghi-conferenza-stampa/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-05T14:18:58+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "a4af697c98d8ed",
-      "title": "Il Palermo verso Verona: gli infortuni e il calendario",
-      "label": "Il Palermo verso Verona: gli infortuni e il calendario",
-      "url": "https://livesicilia.it/serie-b-verona-palermo-orario-giorno-calendario/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-02T05:50:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
