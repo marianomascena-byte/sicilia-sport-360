@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T05:55:32.845036+00:00",
+  "generated_at": "2026-12-10T22:25:36.675258+00:00",
   "sources_ok": 1,
   "rss_ok": 1,
   "searches_ok": 0,
-  "status": "active",
+  "status": "stale",
   "articles": [
     {
       "id": "bbc929e382891f",
@@ -12,16 +12,6 @@
       "url": "https://livesicilia.it/palermo-beffato-le-pagelle-rosanero/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-09T21:20:20+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "c09ddfc44cf497",
-      "title": "Palermo a Verona, al Bentegodi una sfida tra… “nobili”",
-      "label": "Palermo a Verona, al Bentegodi una sfida tra… “nobili”",
-      "url": "https://livesicilia.it/palermo-a-verona-al-bentegodi-una-sfida-tra-nobili/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-06T06:00:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
