@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-09T15:24:32.258765+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-12-10T05:55:32.845036+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 1,
-  "status": "stale",
+  "searches_ok": 0,
+  "status": "active",
   "articles": [
+    {
+      "id": "bbc929e382891f",
+      "title": "Palermo beffato, le pagelle rosanero",
+      "label": "Palermo beffato, le pagelle rosanero",
+      "url": "https://livesicilia.it/palermo-beffato-le-pagelle-rosanero/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-09T21:20:20+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "c09ddfc44cf497",
       "title": "Palermo a Verona, al Bentegodi una sfida tra… “nobili”",
@@ -14,16 +24,6 @@
       "published_at": "2026-12-06T06:00:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
-    },
-    {
-      "id": "547a94896e507d",
-      "title": "Catania-Cavese, Longo: “Vogliamo dare una svolta alla stagione”",
-      "label": "Catania-Cavese, Longo: “Vogliamo dare una svolta alla stagione”",
-      "url": "https://livesicilia.it/catania-cavese-longo-vigilia-dichiarazioni/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-05T20:22:14+00:00",
-      "sport": "Calcio",
-      "province": "Catania"
     }
   ]
 }
