@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-10T22:25:36.675258+00:00",
+  "generated_at": "2026-12-11T11:44:58.026386+00:00",
   "sources_ok": 1,
   "rss_ok": 1,
   "searches_ok": 0,
-  "status": "stale",
+  "status": "active",
   "articles": [
+    {
+      "id": "3054aa71806f26",
+      "title": "I tifosi del Palermo chiedono il via libera per la trasferta a Bologna",
+      "label": "I tifosi del Palermo chiedono il via libera per la trasferta a Bologna",
+      "url": "https://livesicilia.it/bologna-palermo-coppa-italia-tifosi-trasferta/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-11T10:24:47+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "bbc929e382891f",
       "title": "Palermo beffato, le pagelle rosanero",
