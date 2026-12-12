@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-11T11:44:58.026386+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-12T04:34:11.435722+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
+  "searches_ok": 1,
   "status": "active",
   "articles": [
+    {
+      "id": "3e96fb936182c6",
+      "title": "Palermo, Inzaghi ai rosanero: “A Cesena voglio lo stesso spirito di casa”",
+      "label": "Palermo, Inzaghi ai rosanero: “A Cesena voglio lo stesso spirito di casa”",
+      "url": "https://livesicilia.it/palermo-inzaghi-vigilia-cesena-spirito-trasferta/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-11T15:34:06+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "3054aa71806f26",
       "title": "I tifosi del Palermo chiedono il via libera per la trasferta a Bologna",
