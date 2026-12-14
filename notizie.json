@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-13T08:28:44.133338+00:00",
+  "generated_at": "2026-12-14T00:04:30.299467+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
   "searches_ok": 2,
   "status": "active",
   "articles": [
+    {
+      "id": "42dbb2e67b56d4",
+      "title": "Catania, rimonta e beffa nel recupero: con il Savoia finisce 3-3",
+      "label": "Catania, rimonta e beffa nel recupero: con il Savoia finisce 3-3",
+      "url": "https://livesicilia.it/savoia-catania-3-3-pareggio-recupero/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-13T18:52:53+00:00",
+      "sport": "Calcio",
+      "province": "Catania"
+    },
     {
       "id": "a12e882c7d4388",
       "title": "Cesena-Palermo, una perla di Johnsen decide il match: le pagelle",
@@ -32,16 +42,6 @@
       "url": "https://livesicilia.it/bologna-palermo-coppa-italia-tifosi-trasferta/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-11T10:24:47+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "bbc929e382891f",
-      "title": "Palermo beffato, le pagelle rosanero",
-      "label": "Palermo beffato, le pagelle rosanero",
-      "url": "https://livesicilia.it/palermo-beffato-le-pagelle-rosanero/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-09T21:20:20+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
