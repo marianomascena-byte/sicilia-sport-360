@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-14T13:53:30.766542+00:00",
+  "generated_at": "2026-12-15T11:20:23.945346+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 2,
   "status": "active",
   "articles": [
+    {
+      "id": "be4728ec4eb204",
+      "title": "Il Palermo a Bologna, sognando i quarti con l’Inter: dove vederla in tv",
+      "label": "Il Palermo a Bologna, sognando i quarti con l’Inter: dove vederla in tv",
+      "url": "https://livesicilia.it/coppa-italia-bologna-palermo-dove-vederla-in-tv/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-15T05:30:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "42dbb2e67b56d4",
       "title": "Catania, rimonta e beffa nel recupero: con il Savoia finisce 3-3",
@@ -32,16 +42,6 @@
       "url": "https://livesicilia.it/palermo-inzaghi-vigilia-cesena-spirito-trasferta/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-11T15:34:06+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "3054aa71806f26",
-      "title": "I tifosi del Palermo chiedono il via libera per la trasferta a Bologna",
-      "label": "I tifosi del Palermo chiedono il via libera per la trasferta a Bologna",
-      "url": "https://livesicilia.it/bologna-palermo-coppa-italia-tifosi-trasferta/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-11T10:24:47+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
