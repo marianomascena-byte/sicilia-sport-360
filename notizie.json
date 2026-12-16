@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:55:25.327791+00:00",
+  "generated_at": "2026-12-16T22:59:41.878233+00:00",
   "sources_ok": 1,
   "rss_ok": 1,
   "searches_ok": 0,
-  "status": "active",
+  "status": "stale",
   "articles": [
     {
       "id": "e47ba34d82e010",
@@ -34,16 +34,6 @@
       "published_at": "2026-12-13T18:52:53+00:00",
       "sport": "Calcio",
       "province": "Catania"
-    },
-    {
-      "id": "a12e882c7d4388",
-      "title": "Cesena-Palermo, una perla di Johnsen decide il match: le pagelle",
-      "label": "Cesena-Palermo, una perla di Johnsen decide il match: le pagelle",
-      "url": "https://livesicilia.it/cesena-palermo-0-1-le-pagelle/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-12T18:48:31+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
     }
   ]
 }
