@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-15T11:20:23.945346+00:00",
+  "generated_at": "2026-12-16T05:05:48.279080+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 2,
+  "searches_ok": 3,
   "status": "active",
   "articles": [
+    {
+      "id": "e47ba34d82e010",
+      "title": "Bologna di rigore. Palermo, che peccato!",
+      "label": "Bologna di rigore. Palermo, che peccato!",
+      "url": "https://livesicilia.it/bologna-di-rigore-palermo-che-peccato/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-15T22:12:42+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "be4728ec4eb204",
       "title": "Il Palermo a Bologna, sognando i quarti con l’Inter: dove vederla in tv",
@@ -32,16 +42,6 @@
       "url": "https://livesicilia.it/cesena-palermo-0-1-le-pagelle/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-12T18:48:31+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "3e96fb936182c6",
-      "title": "Palermo, Inzaghi ai rosanero: “A Cesena voglio lo stesso spirito di casa”",
-      "label": "Palermo, Inzaghi ai rosanero: “A Cesena voglio lo stesso spirito di casa”",
-      "url": "https://livesicilia.it/palermo-inzaghi-vigilia-cesena-spirito-trasferta/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-11T15:34:06+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
