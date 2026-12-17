@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T16:28:39.043665+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-12-17T20:43:35.501220+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 0,
   "status": "stale",
   "articles": [
     {
@@ -24,16 +24,6 @@
       "published_at": "2026-12-15T05:30:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
-    },
-    {
-      "id": "42dbb2e67b56d4",
-      "title": "Catania, rimonta e beffa nel recupero: con il Savoia finisce 3-3",
-      "label": "Catania, rimonta e beffa nel recupero: con il Savoia finisce 3-3",
-      "url": "https://livesicilia.it/savoia-catania-3-3-pareggio-recupero/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-13T18:52:53+00:00",
-      "sport": "Calcio",
-      "province": "Catania"
     }
   ]
 }
