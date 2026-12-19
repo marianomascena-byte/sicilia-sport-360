@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-19T10:38:16.004461+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-12-19T15:37:23.654788+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 2,
-  "status": "stale",
+  "searches_ok": 0,
+  "status": "active",
   "articles": [
+    {
+      "id": "52402cc2323c65",
+      "title": "Palermo-Entella, Inzaghi: “Gara importante, andiamo a combattere”",
+      "label": "Palermo-Entella, Inzaghi: “Gara importante, andiamo a combattere”",
+      "url": "https://livesicilia.it/palermo-entella-inzaghi-partita-importante/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-19T13:52:15+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "e47ba34d82e010",
       "title": "Bologna di rigore. Palermo, che peccato!",
