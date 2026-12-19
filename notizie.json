@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T04:55:24.642478+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-19T10:38:16.004461+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
+  "searches_ok": 2,
   "status": "stale",
   "articles": [
     {
@@ -12,16 +12,6 @@
       "url": "https://livesicilia.it/bologna-di-rigore-palermo-che-peccato/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-15T22:12:42+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "be4728ec4eb204",
-      "title": "Il Palermo a Bologna, sognando i quarti con l’Inter: dove vederla in tv",
-      "label": "Il Palermo a Bologna, sognando i quarti con l’Inter: dove vederla in tv",
-      "url": "https://livesicilia.it/coppa-italia-bologna-palermo-dove-vederla-in-tv/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-15T05:30:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
