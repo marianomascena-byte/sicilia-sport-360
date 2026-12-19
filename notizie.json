@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T19:21:28.041766+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-19T22:22:49.174235+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
+  "searches_ok": 2,
   "status": "active",
   "articles": [
     {
@@ -12,16 +12,6 @@
       "url": "https://livesicilia.it/palermo-entella-inzaghi-partita-importante/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-19T13:52:15+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "e47ba34d82e010",
-      "title": "Bologna di rigore. Palermo, che peccato!",
-      "label": "Bologna di rigore. Palermo, che peccato!",
-      "url": "https://livesicilia.it/bologna-di-rigore-palermo-che-peccato/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-15T22:12:42+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
