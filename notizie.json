@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-20T07:00:51.026955+00:00",
-  "sources_ok": 1,
+  "generated_at": "2026-12-20T13:10:31.946938+00:00",
+  "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 0,
+  "searches_ok": 2,
   "status": "active",
   "articles": [
+    {
+      "id": "d3fb92752c61ef",
+      "title": "Catania Fc, Pelligra ai tifosi: “Avanti col progetto”. Oggi in campo con il Foggia",
+      "label": "Catania Fc, Pelligra ai tifosi: “Avanti col progetto”. Oggi in campo con il Foggia",
+      "url": "https://livesicilia.it/catania-pelligra-progetto-longo-convocati-foggia/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-20T08:20:38+00:00",
+      "sport": "Calcio",
+      "province": "Catania"
+    },
     {
       "id": "cd21a23b9fa3e7",
       "title": "Palermo, Inzaghi si affida al 4-3-3 per affrontare la Virtrus Entella",
