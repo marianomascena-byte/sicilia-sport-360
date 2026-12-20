@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-20T01:23:06.810843+00:00",
-  "sources_ok": 2,
+  "generated_at": "2026-12-20T07:00:51.026955+00:00",
+  "sources_ok": 1,
   "rss_ok": 1,
-  "searches_ok": 1,
+  "searches_ok": 0,
   "status": "active",
   "articles": [
+    {
+      "id": "cd21a23b9fa3e7",
+      "title": "Palermo, Inzaghi si affida al 4-3-3 per affrontare la Virtrus Entella",
+      "label": "Palermo, Inzaghi si affida al 4-3-3 per affrontare la Virtrus Entella",
+      "url": "https://livesicilia.it/palermo-inzaghi-si-affida-al-4-3-3-per-affrontare-la-virtrus-entella/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-20T06:40:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "52402cc2323c65",
       "title": "Palermo-Entella, Inzaghi: “Gara importante, andiamo a combattere”",
