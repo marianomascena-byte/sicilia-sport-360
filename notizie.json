@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T09:14:27.871277+00:00",
+  "generated_at": "2026-12-23T21:38:37.474630+00:00",
   "sources_ok": 1,
   "rss_ok": 0,
-  "searches_ok": 1,
+  "searches_ok": 2,
   "status": "stale",
   "articles": [
     {
@@ -22,16 +22,6 @@
       "url": "https://livesicilia.it/palermo-inzaghi-si-affida-al-4-3-3-per-affrontare-la-virtrus-entella/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-20T06:40:00+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "52402cc2323c65",
-      "title": "Palermo-Entella, Inzaghi: “Gara importante, andiamo a combattere”",
-      "label": "Palermo-Entella, Inzaghi: “Gara importante, andiamo a combattere”",
-      "url": "https://livesicilia.it/palermo-entella-inzaghi-partita-importante/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-19T13:52:15+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
