@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-27T01:58:49.634679+00:00",
+  "generated_at": "2026-12-27T08:39:44.738264+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
   "searches_ok": 1,
-  "status": "stale",
-  "articles": []
+  "status": "active",
+  "articles": [
+    {
+      "id": "c1d709fa87bf29",
+      "title": "Il Palermo sfida in trasferta il Modena per restare capolista al giro di boa",
+      "label": "Il Palermo sfida in trasferta il Modena per restare capolista al giro di boa",
+      "url": "https://livesicilia.it/il-palermo-sfida-in-trasferta-il-modena-per-restare-capolista-al-giro-di-boa/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-27T07:46:04+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    }
+  ]
 }
