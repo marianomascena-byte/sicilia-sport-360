@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-27T15:43:26.420262+00:00",
-  "sources_ok": 1,
-  "rss_ok": 0,
+  "generated_at": "2026-12-27T20:10:30.048503+00:00",
+  "sources_ok": 2,
+  "rss_ok": 1,
   "searches_ok": 1,
   "status": "active",
   "articles": [
+    {
+      "id": "37a6c1485b636b",
+      "title": "Cobolli e Cocciaretto alla United Cup, in campo il 2 e 3 gennaio",
+      "label": "Cobolli e Cocciaretto alla United Cup, in campo il 2 e 3 gennaio",
+      "url": "https://livesicilia.it/cobolli-e-cocciaretto-alla-united-cup-in-campo-il-2-e-3-gennaio/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-27T17:49:52+00:00",
+      "sport": "Calcio",
+      "province": "Enna"
+    },
     {
       "id": "c1d709fa87bf29",
       "title": "Il Palermo sfida in trasferta il Modena per restare capolista al giro di boa",
