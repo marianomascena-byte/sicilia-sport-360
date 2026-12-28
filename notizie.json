@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-28T00:00:03.326836+00:00",
+  "generated_at": "2026-12-28T16:18:20.313831+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 2,
+  "searches_ok": 4,
   "status": "active",
   "articles": [
+    {
+      "id": "09a490fc8abd55",
+      "title": "Il 2026 del Palermo si chiude in vetta: Inzaghi accende il sogno serie A",
+      "label": "Il 2026 del Palermo si chiude in vetta: Inzaghi accende il sogno serie A",
+      "url": "https://livesicilia.it/palermo-capolista-serie-b-2026-inzaghi/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-28T05:45:00+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "37a6c1485b636b",
       "title": "Cobolli e Cocciaretto alla United Cup, in campo il 2 e 3 gennaio",
