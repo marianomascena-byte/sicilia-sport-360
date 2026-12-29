@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-29T00:40:07.018689+00:00",
+  "generated_at": "2026-12-29T07:44:27.848027+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 3,
+  "searches_ok": 1,
   "status": "active",
   "articles": [
+    {
+      "id": "0bcb972176cfb9",
+      "title": "Palermo, via libera al nuovo stadio Barbera: Euro 2032 è più vicino",
+      "label": "Palermo, via libera al nuovo stadio Barbera: Euro 2032 è più vicino",
+      "url": "https://livesicilia.it/stadio-barbera-consiglio-comunale-palermo-euro-2032/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-29T07:16:29+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "781d984a9e1f06",
       "title": "Palermo, il basket in carrozzina al PalaMangano: via con Schifani",
