@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-30T17:36:06.207354+00:00",
+  "generated_at": "2026-12-30T22:55:50.919910+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
   "searches_ok": 1,
-  "status": "stale",
+  "status": "active",
   "articles": [
+    {
+      "id": "a54e0566bec82a",
+      "title": "Stadio, firmata la convenzione: Palermo punta a Euro 2032",
+      "label": "Stadio, firmata la convenzione: Palermo punta a Euro 2032",
+      "url": "https://livesicilia.it/stadio-barbera-convenzione-firmata-euro-2032/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2026-12-30T18:01:07+00:00",
+      "sport": "Calcio",
+      "province": "Palermo"
+    },
     {
       "id": "cdf393cc87af07",
       "title": "Cori contro Palermo a Modena, la denuncia di La Vardera",
