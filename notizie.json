@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T11:32:27.827820+00:00",
+  "generated_at": "2026-12-31T18:57:58.293035+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 2,
+  "searches_ok": 1,
   "status": "active",
   "articles": [
     {
@@ -64,16 +64,6 @@
       "published_at": "2026-12-28T05:45:00+00:00",
       "sport": "Calcio",
       "province": "Palermo"
-    },
-    {
-      "id": "37a6c1485b636b",
-      "title": "Cobolli e Cocciaretto alla United Cup, in campo il 2 e 3 gennaio",
-      "label": "Cobolli e Cocciaretto alla United Cup, in campo il 2 e 3 gennaio",
-      "url": "https://livesicilia.it/cobolli-e-cocciaretto-alla-united-cup-in-campo-il-2-e-3-gennaio/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-27T17:49:52+00:00",
-      "sport": "Calcio",
-      "province": "Enna"
     }
   ]
 }
