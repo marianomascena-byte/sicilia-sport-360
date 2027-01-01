@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T00:17:19.485468+00:00",
+  "generated_at": "2027-01-01T07:14:01.398143+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
-  "searches_ok": 1,
-  "status": "active",
+  "searches_ok": 2,
+  "status": "stale",
   "articles": [
     {
       "id": "8d3e59f9ba7a13",
@@ -53,16 +53,6 @@
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-28T17:45:05+00:00",
       "sport": "Pallacanestro",
-      "province": "Palermo"
-    },
-    {
-      "id": "09a490fc8abd55",
-      "title": "Il 2026 del Palermo si chiude in vetta: Inzaghi accende il sogno serie A",
-      "label": "Il 2026 del Palermo si chiude in vetta: Inzaghi accende il sogno serie A",
-      "url": "https://livesicilia.it/palermo-capolista-serie-b-2026-inzaghi/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-28T05:45:00+00:00",
-      "sport": "Calcio",
       "province": "Palermo"
     }
   ]
