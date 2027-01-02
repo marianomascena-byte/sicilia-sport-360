@@ -1,10 +1,20 @@
 {
-  "generated_at": "2027-01-02T09:38:46.902500+00:00",
+  "generated_at": "2027-01-02T16:39:18.881789+00:00",
   "sources_ok": 2,
   "rss_ok": 1,
   "searches_ok": 2,
-  "status": "stale",
+  "status": "active",
   "articles": [
+    {
+      "id": "56e9488370f877",
+      "title": "Meta Catania, lunedì la semifinale di Supercoppa contro il Napoli",
+      "label": "Meta Catania, lunedì la semifinale di Supercoppa contro il Napoli",
+      "url": "https://livesicilia.it/meta-catania-napoli-semifinale-supercoppa-futsal/",
+      "source": "LiveSicilia Sport",
+      "published_at": "2027-01-02T15:56:06+00:00",
+      "sport": "Calcio",
+      "province": "Catania"
+    },
     {
       "id": "8d3e59f9ba7a13",
       "title": "Catania Fc, un 2026 sulle montagne russe: dai sogni di B alle incertezze",
@@ -22,16 +32,6 @@
       "url": "https://livesicilia.it/stadio-barbera-convenzione-firmata-euro-2032/",
       "source": "LiveSicilia Sport",
       "published_at": "2026-12-30T18:01:07+00:00",
-      "sport": "Calcio",
-      "province": "Palermo"
-    },
-    {
-      "id": "cdf393cc87af07",
-      "title": "Cori contro Palermo a Modena, la denuncia di La Vardera",
-      "label": "Cori contro Palermo a Modena, la denuncia di La Vardera",
-      "url": "https://livesicilia.it/modena-palermo-cori-offensivi-denuncia-la-vardera/",
-      "source": "LiveSicilia Sport",
-      "published_at": "2026-12-29T14:40:07+00:00",
       "sport": "Calcio",
       "province": "Palermo"
     }
